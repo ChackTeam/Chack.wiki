@@ -1,5 +1,3 @@
-# 프로젝트 사용 OpenAPI 가이드
-
 ## 목차
 1. [개요](#개요)
 2. [VWORLD API](#vworld-api)
