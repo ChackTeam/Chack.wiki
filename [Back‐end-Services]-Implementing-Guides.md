@@ -1,4 +1,4 @@
-# Cloud Functions 구현 가이드
+# Cloud Functions Implementing Guides
 
 ## 목차
 1. [개요](#개요)
