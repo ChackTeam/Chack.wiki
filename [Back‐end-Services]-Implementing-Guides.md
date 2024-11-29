@@ -1,5 +1,3 @@
-# Cloud Functions Implementing Guides
-
 ## 목차
 1. [개요](#개요)
 2. [기능 구성](#기능-구성)
